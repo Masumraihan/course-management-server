@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start:prod": "node ./dist/server.js",
-    "dev": "tsnd --respawn src/server.ts",
-    "build": "tsc",
+    "start:prod": "node init && node ./dist/server.js",
+    "dev": "node init && tsnd --respawn src/server.ts",
+    "build": "node init && tsc",
     "lint": "eslint src --ignore-path .eslintignore --ext .ts",
     "lint:fix": "npx eslint src --fix",
     "prettier": "prettier --ignore-path .gitignore --write \"src/**/*.+(ts|json)\"",
@@ -25,6 +25,7 @@
     "jsonwebtoken": "^9.0.2",
     "moment": "^2.30.1",
     "mongoose": "^8.0.1",
+    "node-fetch": "^3.3.2",
     "ts-node-dev": "^2.0.0",
     "zod": "^3.22.4"
   },
